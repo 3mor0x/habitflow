@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HabitFlow | Premium Tracker</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-glow circle-1"></div>
+    <div class="background-glow circle-2"></div>
+
+    <div class="app-container">
+        <header class="header">
+            <div class="header-titles">
+                <h1><i class="fa-solid fa-layer-group"></i> HabitFlow</h1>
+                <p>Build discipline. Track your daily progress effortlessly.</p>
+                <p id="current-date" class="live-date"></p>
+            </div>
+            <form id="habit-form" class="add-habit-form">
+                <div class="input-group">
+                    <i class="fa-solid fa-bullseye"></i>
+                    <input type="text" id="habit-input" placeholder="e.g., Code for 2 hours..." required>
+                </div>
+                <button type="submit"><i class="fa-solid fa-plus"></i> Add</button>
+            </form>
+        </header>
+
+        <main>
+            <div id="habits-container" class="habits-grid"></div>
+            <div id="empty-state" class="empty-state">
+                <div class="empty-icon"><i class="fa-solid fa-rocket"></i></div>
+                <h3>Ready to level up?</h3>
+                <p>Your dashboard is empty. Add your first habit above.</p>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
